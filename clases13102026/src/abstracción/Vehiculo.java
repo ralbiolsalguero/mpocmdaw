@@ -26,6 +26,7 @@ class Coche extends Vehiculo {
         return 50 * dias;
     }
 
+
 }
 
 class Moto extends Vehiculo {

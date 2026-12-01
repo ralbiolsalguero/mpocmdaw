@@ -1,0 +1,21 @@
+Crea una aplicación en Java que simule distintos métodos de pago en un comercio electrónico:
+
+Interfaz MetodoPago:
+
+Método boolean procesarPago(double monto)
+
+Método String obtenerDetalles()
+
+Clases que implementen MetodoPago:
+
+TarjetaCredito: Tiene atributos numeroTarjeta (String) y limiteDisponible (double). Al pagar, verifica si el monto no supera el límite; si es válido, descuenta el monto del límite y devuelve true.
+
+PayPal: Tiene atributos email (String) y saldo (double). Al pagar, cobra una comisión adicional del 2% sobre el monto. Verifica si tiene saldo suficiente para cubrir el total (monto + comisión), descuenta y devuelve true.
+
+TransferenciaBancaria: Tiene atributo iban (String). Siempre aprueba el pago (true) simulando que queda pendiente de validación bancaria.
+
+Clase principal (Tienda / Main):
+
+Crea una lista (List<MetodoPago>) con al menos un objeto de cada tipo.
+
+Crea un método realizarCobro(MetodoPago metodo, double cantidad) que ejecute el pago e imprima si fue aprobado o rechazado junto con los detalles del método usado.
